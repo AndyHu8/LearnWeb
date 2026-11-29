@@ -1,0 +1,11 @@
+button {
+    transition: 0.5s ease-in-out;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+section {
+    padding: 5rem 20rem;
+}

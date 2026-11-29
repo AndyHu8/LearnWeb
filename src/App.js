@@ -1,7 +1,12 @@
+import './Global.css'
+import './Variables.css'
+
+import Home from "./Home/Home";
+
 function App() {
   return (
-    <div className="App">
-      Learn Web
+    <div>
+      <Home/>
     </div>
   );
 }
