@@ -1,15 +1,16 @@
 import './Home.css'
+import { GoNorthStar } from "react-icons/go";
 
 function Home() {
   return (
     <section className='home-wrapper'>
-        <p>Next-generation of learning</p>
-        <h1>Transform PDFs into Powerful Study Tools</h1>
-        <h2>Upload your course materials and let our intelligent engine generate highly effective flashcards.
-            Master your subjects faster with scientifically-proven spaced repetition.</h2>
+        <p><GoNorthStar className='star-icon'/> Die Zukunft des Lernens</p>
+        <h1>Transformiere dein Lernmaterial in das KI-Werkzeug der Zukunft!</h1>
+        <h2>Lade deine Lernmaterialien hoch und verwandle sie mithilfe unserer KI in intelligente Lernkarten. Lerne effizienter, 
+          festige dein Wissen und erreiche deine Lernziele schneller.</h2>
         <div className='home-buttons'>
-            <button>Start Learning Free</button>
-            <button>Sign In</button>
+            <button className='start-button'>Starte deine Reise</button>
+            <button className='login-button'>Coming soon</button>
         </div>
     </section>
   );
